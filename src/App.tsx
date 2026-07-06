@@ -232,7 +232,7 @@ export default function App() {
         </div>
       )}
 
-      {/* 导航栏 */}
+      {/* 导航栏 好 */}
       <Navbar credits={creditsData?.balance ?? 100} onScrollToStudio={handleStartCreating} onGoHome={() => switchToFloor(-1)} currentFloor={activeFloor} />
 
       {/* 右侧楼层导航 */}
