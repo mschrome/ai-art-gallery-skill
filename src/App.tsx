@@ -27,7 +27,7 @@ const FLOOR_DATA = [
   { theme: 'studio' as const, badge: 'STUDIO', title: "Your Vision, AI's Canvas", subtitle: 'Choose a style, describe your idea, and watch it come to life' },
 ];
 
-/** 所有 section 的 data-theme 值，按顺序 */
+/** 所有 section 的 data-theme 值，按顺序来 */
 const ALL_SECTIONS = ['hero', 'cyberpunk', 'anime', 'ink', 'pixel', 'studio'] as const;
 
 export default function App() {
